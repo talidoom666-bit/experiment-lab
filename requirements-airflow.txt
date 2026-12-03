@@ -1,0 +1,4 @@
+-r requirements.txt
+apache-airflow==3.4.0
+Faker==40.63.0
+requests==2.34.2

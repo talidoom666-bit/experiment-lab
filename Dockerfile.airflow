@@ -1,0 +1,11 @@
+FROM apache/airflow:3.4.0-python3.11
+
+COPY requirements*.txt /opt/requirements/
+RUN pip install --no-cache-dir -r /opt/requirements/requirements-airflow.txt \
+    && pip check
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONPATH=/opt/project/src
+
+COPY --chown=airflow:root . /opt/project/
+RUN mkdir -p /opt/project/dags

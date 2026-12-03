@@ -1,0 +1,12 @@
+{
+  "experiment_name": "checkout_button_test",
+  "hypothesis": "Новая кнопка оформления заказа увеличивает вероятность покупки.",
+  "number_of_users": 10000,
+  "seed": 42,
+  "group_b_assignment_probability": 0.5,
+  "purchase_probability_a": 0.1,
+  "purchase_probability_b": 0.12,
+  "start_at": "2026-11-01T00:00:00Z",
+  "end_at": "2026-11-15T00:00:00Z",
+  "alpha": 0.05
+}
