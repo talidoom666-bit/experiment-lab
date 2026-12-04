@@ -26,5 +26,7 @@ logs/
 Thumbs.db
 .DS_Store
 
-# Internal working notes (not published)
-docs/WORK_CONTEXT_old.md
+# Internal working notes and agent settings (not published)
+.clinerules/
+.clineignore
+docs/WORK_CONTEXT.md
